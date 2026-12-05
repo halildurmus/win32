@@ -1,1 +1,5 @@
+analyzer:
+  exclude:
+    - build/**
+    - windows/**
 include: package:halildurmus_lints/flutter.yaml
