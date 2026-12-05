@@ -3,3 +3,6 @@ include: package:halildurmus_lints/flutter.yaml
 analyzer:
   errors:
     todo: ignore
+  exclude:
+    - build/**
+    - windows/**
