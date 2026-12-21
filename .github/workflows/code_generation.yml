@@ -33,7 +33,7 @@ jobs:
           cache-key: flutter-:os:-:channel:-:version:-:arch:-:hash:-${{ hashFiles('**/pubspec.lock') }}
 
       - name: 📦 Activate Melos
-        uses: bluefireteam/melos-action@b79b63bcd183f823740a7976cbdb4b0fc95a0eb8
+        uses: bluefireteam/melos-action@97234e288bb35920b8bf031e34f3abd345634ec2
 
       - name: 📦 Install Workspace Dependencies
         run: dart pub get
